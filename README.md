@@ -18,7 +18,7 @@
 ## Как установить
 1. Скачайте проект к себе на компьютер. Самый простой способ через Git:
    ```bash
-   https://github.com/ghoriio/python-task-manager.git
+   https://github.com/ghoriio/python-task-manager
 ## Дополнительная документация
 - [Инструкция по установке](docs/INSTALL.md)
 - [Руководство пользователя](docs/USER_GUIDE.md)
