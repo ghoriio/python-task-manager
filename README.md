@@ -19,4 +19,9 @@
 1. Скачайте проект к себе на компьютер. Самый простой способ через Git:
    ```bash
    git clone https://github.com/ghoriio/python-task-manager.git
-   - [Часто задаваемые вопросы (FAQ)](docs/FAQ.md)
+## Дополнительная документация
+- [Инструкция по установке](docs/INSTALL.md)
+- [Руководство пользователя](docs/USER_GUIDE.md)
+- [Как тестировать программу](docs/TESTING.md)
+- [Часто задаваемые вопросы (FAQ)](docs/FAQ.md)
+
