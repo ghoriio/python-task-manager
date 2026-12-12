@@ -34,6 +34,7 @@ def read_number(prompt):
     try:
         return int(input(prompt))
     except ValueError:
+ print("Ошибка: пожалуйста, введите целое число.") 
         return None
 
 def menu():
