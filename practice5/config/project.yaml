@@ -1,0 +1,8 @@
+name: Task Manager
+version: "1.0"
+developer: Student
+features:
+  - add
+  - list
+  - delete
+debug: false
