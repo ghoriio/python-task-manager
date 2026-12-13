@@ -34,7 +34,7 @@ def read_number(prompt):
     try:
         return int(input(prompt))
     except ValueError:
- print("ОШИБКА! Вы ввели не число. Попробуйте еще раз.") 
+        print("ОШИБКА! Вы ввели не число. Попробуйте еще раз.") 
         return None
 
 def menu():
@@ -44,7 +44,7 @@ def menu():
         print("2. Показать задачи")
         print("3. Отметить задачу выполненной")
         print("4. Удалить задачу")
-       print("9. Помощь")
+        print("9. Помощь")
         print("0. Выход")
         choice = input("Выберите пункт меню: ").strip()
         if choice == "1":
@@ -60,7 +60,7 @@ def menu():
         elif choice == "4":
             number = read_number("Введите номер задачи: ")
             print("Задача удалена." if delete_task(number) else "Задача с таким номером не найдена.")
-          elif choice == "9":
+        elif choice == "9":
             print("\n--- СПРАВКА ---")
             print("1 - Добавить задачу в список")
             print("2 - Показать все текущие задачи")

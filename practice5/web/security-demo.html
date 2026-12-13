@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>XSS Тест</title></head>
+<body>
+    <h2>Тест на XSS</h2>
+    <input type="text" id="userInput" placeholder="Введите HTML-тег...">
+    <button id="btn">Отправить</button>
+    
+    <p>Небезопасный вывод (innerHTML):</p>
+    <div id="unsafeOutput" style="border: 1px solid red; padding: 5px;"></div>
+    
+    <p>Безопасный вывод (textContent):</p>
+    <div id="safeOutput" style="border: 1px solid green; padding: 5px;"></div>
+
+    <script>
+        document.getElementById('btn').addEventListener('click', function() {
+            const input = document.getElementById('userInput').value;
+            // Небезопасно: браузер выполнит тег
+            document.getElementById('unsafeOutput').innerHTML = input; 
+            // Безопасно: браузер покажет тег как текст
+            document.getElementById('safeOutput').textContent = input; 
+        });
+    </script>
+</body>
+</html>
